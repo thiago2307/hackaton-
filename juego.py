@@ -177,6 +177,9 @@ while jugando:
     VENTANA.blit(texto_puntos, (ANCHO // 2 - 50, 510))
     VENTANA.blit(texto_tareas, (ANCHO - 300, 510))
 
+    pygame.mixer.music.load("./musica.mp3")
+    pygame.mixer.music.play(-1)
+
     pygame.display.flip()
 
 pygame.quit()
